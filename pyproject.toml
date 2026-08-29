@@ -1,0 +1,23 @@
+[project]
+name = "ollama-agent-sandbox"
+version = "0.1.0"
+description = "Local Agentic AI sandbox using LangChain, LangGraph, and Ollama"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.0",
+    "langgraph>=0.2.0",
+    "langchain-ollama>=0.2.0",
+    "chromadb>=0.5.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.2.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "jupyterlab>=4.0.0",
+]
