@@ -1,4 +1,4 @@
-from langgraph.prebuilt import create_react_agent
+from langchain.agents import create_agent
 from src.shared.llm_factory import get_ollama_llm
 from src.shared.logger import logger
 from src.tools.web_search.database import search_inventory
@@ -7,7 +7,7 @@ from src.tools.local_executors.python_repl import execute_python_code
 def create_single_agent():
     tools = [search_inventory, execute_python_code]
     llm = get_ollama_llm()
-    return create_react_agent(llm, tools)
+    return create_agent(llm, tools)
 
 if __name__ == "__main__":
     agent = create_single_agent()
